@@ -1,0 +1,1 @@
+Log cross checking is a particular instance of the [record linkage](https://en.wikipedia.org/wiki/Record_linkage) problem. For inexact callsign matching, I am thinking of using the [Jaro-Winkler distance](https://en.wikipedia.org/wiki/Jaro%E2%80%93Winkler_distance) metric.
